@@ -12,8 +12,8 @@ const NAV_LINKS = [
 ]
 
 const MAPS_URL =
-  "https://www.google.com/maps/dir/?api=1&destination=Meenachipuram+Velanpatti+Tamil+Nadu+624401"
-const PHONE = "tel:+910000000000"
+  "https://www.google.com/maps/dir/?api=1&destination=Natham+GH+Dindigul+Tamil+Nadu+624001"
+const PHONE = "tel:+919486824442"
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false)

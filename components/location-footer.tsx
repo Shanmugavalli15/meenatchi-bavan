@@ -1,12 +1,14 @@
 import { MapPin, Clock, Phone, Navigation, Car, ShoppingBag, Utensils, Leaf } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
-const ADDRESS =
-  "99 A, Dindigul - Natham - Karaikudi Road, Meenachipuram, Velanpatti, Tamil Nadu 624401"
+const ADDRESS = "Natham GH Opposite, Dindigul District, Tamil Nadu 624001"
+const MOBILE = "9486824442"
+const LANDLINE = "04544-245045"
+const MANAGER = "Mr. Nagaraj"
 const MAPS_URL =
-  "https://www.google.com/maps/dir/?api=1&destination=Meenachipuram+Velanpatti+Tamil+Nadu+624401"
+  "https://www.google.com/maps/dir/?api=1&destination=Natham+GH+Dindigul+Tamil+Nadu+624001"
 const MAPS_EMBED =
-  "https://www.google.com/maps?q=Meenachipuram+Velanpatti+Tamil+Nadu+624401&output=embed"
+  "https://www.google.com/maps?q=Natham+Government+Hospital+Dindigul+Tamil+Nadu+624001&output=embed"
 
 export function LocationFooter() {
   return (
@@ -44,6 +46,31 @@ export function LocationFooter() {
               </div>
             </div>
 
+            <div className="flex gap-3">
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+                <Phone className="h-5 w-5" aria-hidden="true" />
+              </span>
+              <div>
+                <p className="font-semibold text-foreground">Contact Us</p>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  Mobile:{" "}
+                  <a href={`tel:+91${MOBILE}`} className="font-medium text-primary hover:underline">
+                    {MOBILE}
+                  </a>
+                </p>
+                <p className="text-sm text-muted-foreground">
+                  Landline:{" "}
+                  <a
+                    href={`tel:+91${LANDLINE.replace(/-/g, "").replace(/^0/, "")}`}
+                    className="font-medium text-primary hover:underline"
+                  >
+                    {LANDLINE}
+                  </a>
+                </p>
+                <p className="text-sm text-muted-foreground">Manager: {MANAGER}</p>
+              </div>
+            </div>
+
             <div className="flex flex-wrap gap-2">
               {[
                 { icon: Utensils, label: "Dine-In" },
@@ -70,7 +97,7 @@ export function LocationFooter() {
                 Get Directions
               </Button>
               <Button
-                render={<a href="tel:+910000000000" />}
+                render={<a href={`tel:+91${MOBILE}`} />}
                 nativeButton={false}
                 variant="outline"
                 className="h-11 border-primary/40 text-primary hover:bg-primary/5"
