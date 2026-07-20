@@ -1,14 +1,15 @@
 import { MapPin, Clock, Phone, Navigation, Car, ShoppingBag, Utensils, Leaf } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
-const ADDRESS = "Natham GH Opposite, Dindigul District, Tamil Nadu 624001"
+const ADDRESS =
+  "99 A, Dindigul - Natham - Singampunari-Tiruppattur-Karaikudi Rd, Meenachipuram, Velanpatti, Tamil Nadu 624401"
 const MOBILE = "9486824442"
 const LANDLINE = "04544-245045"
 const MANAGER = "Mr. Nagaraj"
 const MAPS_URL =
-  "https://www.google.com/maps/dir/?api=1&destination=Natham+GH+Dindigul+Tamil+Nadu+624001"
+  "https://www.google.com/maps/dir/?api=1&destination=Meenachipuram+Velanpatti+Tamil+Nadu+624401"
 const MAPS_EMBED =
-  "https://www.google.com/maps?q=Natham+Government+Hospital+Dindigul+Tamil+Nadu+624001&output=embed"
+  "https://www.google.com/maps?q=Meenachipuram+Velanpatti+Tamil+Nadu+624401&output=embed"
 
 export function LocationFooter() {
   return (

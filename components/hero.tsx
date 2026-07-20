@@ -13,16 +13,16 @@ export function Hero() {
         <div className="flex flex-col items-start">
           <span className="inline-flex items-center gap-2 rounded-full border border-secondary/30 bg-secondary/10 px-3 py-1.5 text-xs font-semibold uppercase tracking-wide text-secondary">
             <span className="h-2 w-2 rounded-full bg-secondary" />
-            100% Pure Vegetarian
+            100% Pure Veg • Highway Dining • Rated 3.8★ by 1,200+ Diners
           </span>
 
           <h1 className="mt-5 text-balance font-serif text-4xl font-bold leading-[1.08] text-foreground sm:text-5xl lg:text-6xl">
-            Authentic South Indian Pure Veg Comfort on the Highway.
+            Authentic Pure Veg Comfort on the Highway.
           </h1>
 
           <p className="mt-5 max-w-xl text-pretty text-base leading-relaxed text-muted-foreground md:text-lg">
-            Freshly made daily tiffin, authentic Chettinad-style veg specialties, hearty meals, and
-            piping hot filter coffee. The perfect pitstop for travelers and families.
+            Freshly made daily tiffin starting at ₹8, crispy dosas, Paniyaram, Chilli Parotta,
+            noodles, and piping-hot meals served fast for travelers and families.
           </p>
 
           <div className="mt-7 flex w-full flex-col gap-3 sm:w-auto sm:flex-row">

@@ -3,20 +3,20 @@ import { Star, Quote } from "lucide-react"
 const REVIEWS = [
   {
     quote:
-      "The perfect breakfast stop on the Dindigul-Karaikudi stretch. Crispy dosas and incredible filter coffee!",
-    name: "Ravi Kumar",
+      "Outstanding value for money! Idli for ₹10 and delicious Paniyaram (4 pcs) for just ₹16. Authentic taste and fast service.",
+    name: "Sathiya S.",
+    tag: "Local Guide",
+  },
+  {
+    quote:
+      "Great pitstop on the Dindigul-Karaikudi highway. Highly recommend their Chilli Parotta and SPL Rava Dosa. Sambar and chutneys taste fresh!",
+    name: "Vignesh K.",
     tag: "Highway Traveler",
   },
   {
     quote:
-      "Affordable, clean, and full of flavor. The vegetarian lunch meal is generous and tastes like homemade food.",
-    name: "Lakshmi S.",
-    tag: "Local Regular",
-  },
-  {
-    quote:
-      "Fast service, ideal for family travel breaks. Very reasonable prices for the quality served.",
-    name: "Arun Prakash",
+      "Very affordable pure veg meals (₹65). Clean environment, ample parking space, and family-friendly atmosphere.",
+    name: "Priya R.",
     tag: "Family Diner",
   },
 ]
